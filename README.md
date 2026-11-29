@@ -33,13 +33,5 @@ The best way to reach me is through email me at [konyanacv@gmail.com](mailto:kon
 
 <img src="https://github-readme-streak-stats-eight.vercel.app?user=Calvin-Reinc&theme=tokyonight&hide_border=true&background=1a1b27" height="200" alt="streak graph" />
 
-[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Calvin-Reinc&show_icons=true&include_all_commits=true&theme=tokyonight)](https://github-stats.vercel.app/api?username=Calvin-Reinc&show_icons=true&include_all_commits=true&theme=tokyonight)
+[![GitHub Stats](https://github-stats.vercel.app/api?username=Calvin-Reinc&show_icons=true&include_all_commits=true&theme=tokyonight)](https://github-stats.vercel.app/api?username=Calvin-Reinc&show_icons=true&include_all_commits=true&theme=tokyonight)
 
-## 🏆 GitHub Trophies
-![](https://github-trophies.vercel.app/?username=Calvin-Reinc&theme=tokyonight&no-frame=true&background=1a1b27)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
----
-![Profile Views](https://komarev.com/ghpvc/?username=Calvin-Reinc&color=82C8E5&style=for-the-badge)
