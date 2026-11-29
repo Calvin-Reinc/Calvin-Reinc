@@ -19,7 +19,6 @@ EAT - CODE - GAME - SLEEP - REPEAT
 ---
 
 # 📊 GitHub Stats:
-[![Top Langs](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Calvin-Reinc&theme=tokyonight)](https://github.com/Calvin-Reinc)
 
 <img src="https://github-readme-streak-stats-eight.vercel.app?user=Calvin-Reinc&theme=tokyonight&hide_border=true&background=1a1b27" height="200" alt="streak graph" />
 
