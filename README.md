@@ -23,8 +23,5 @@ EAT - CODE - GAME - SLEEP - REPEAT
 
 <img src="https://github-readme-streak-stats-eight.vercel.app?user=Calvin-Reinc&theme=tokyonight&hide_border=true&background=1a1b27" height="200" alt="streak graph" />
 
-![Stats](https://github-readme-stats.vercel.app/api?username=Calvin-Reinc&show_icons=true&include_all_commits=true)
-![Stats](https://github-readme-stats.vercel.app/api?username=Calvin-Reinc&show_icons=true&include_all_commits=true)
-![Total PRs](https://img.shields.io/github/issues-search?query=author%3ACalvin-Reinc%20is%3Apr&label=Total%20PRs)
 
 
