@@ -23,6 +23,6 @@ EAT - CODE - GAME - SLEEP - REPEAT
 
 <img src="https://github-readme-streak-stats-eight.vercel.app?user=Calvin-Reinc&theme=tokyonight&hide_border=true&background=1a1b27" height="200" alt="streak graph" />
 
-![Your GitHub stats](https://github.com/Calvin-Reinc/github-readme-stats)
+![Stats](https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&include_all_commits=true)
 
 
