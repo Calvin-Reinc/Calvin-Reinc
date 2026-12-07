@@ -1,23 +1,21 @@
-# 💫 About Me:
-
-Calvin
+#######Calvin
 
 Pretoria, South Africa 🇿🇦
 
 EAT - CODE - GAME - SLEEP - REPEAT
 
-# 💻 Tech Stack:
+#   Tech Stack:
 ![Java](https://img.shields.io/badge/Java_21-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot_(Learning)-%236DB33F.svg?style=for-the-badge&logo=springboot&logoColor=white) ![Postgres](https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) 
 ![Apache Maven](https://img.shields.io/badge/Apache_Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)  ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Bootstrap](https://img.shields.io/badge/bootstrap-%237952B3.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![JUnit5](https://img.shields.io/badge/JUnit_5-25A162?style=for-the-badge&logo=junit5&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=Postman&logoColor=white)  ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) 
 
 ---
 
-# 📜 Verified Credentials:
+#  Verified Credentials:
 * **Full Certificate Archive:** [konyana.me/certificates.html](https://konyana.me/certificates.html)
 
 ---
 
-# 📊 GitHub Stats:
+#  GitHub Stats:
 
 <img src="https://github-readme-streak-stats-eight.vercel.app?user=Calvin-Reinc&theme=tokyonight&hide_border=true&background=1a1b27" height="200" alt="streak graph" />
 
