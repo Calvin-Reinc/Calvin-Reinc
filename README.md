@@ -68,9 +68,9 @@ I enjoy learning by building projects, experimenting with new technologies, and 
 ### Let's build together.
 
 <p align="left">   
-  <a href="www.linkedin.com/in/konyanacv">     
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>  
-  </a>   
+  <a href="https://linkedin.com" target="_blank" rel="noreferrer">
+    <img src="https://shields.io" alt="LinkedIn" height="28" />
+  </a>  
   <a href="[https://konyana.me](https://konyana.me)">     
     <img
     src="https://konyana.me/media/icons/favicon.ico"
