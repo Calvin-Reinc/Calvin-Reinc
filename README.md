@@ -78,6 +78,9 @@ I enjoy learning by building projects, experimenting with new technologies, and 
     alt="Portfolio">   
   </a> 
 </p>
+<a href="https://konyana.me">
+  <img src="https://konyana.me/favicon.ico" width="20" height="20" alt="Portfolio"/> Portfolio
+</a>
 
 <p align="center">
   **Thanks for stopping by! 🚀**
