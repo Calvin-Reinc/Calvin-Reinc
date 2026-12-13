@@ -19,7 +19,7 @@ I enjoy learning by building projects, experimenting with new technologies, and 
 - 🏗️ Exploring enterprise Java, Spring Boot and application architecture.
 - 🗄️ Interested in database design, persistence and API development.
 - 🧠 Always learning, exploring ai and refining my problem-solving skills.
-- 🎮 When I'm not coding, I'm probably gaming.
+- 🎮 When I'm not on an IDE, I'm probably on CODM(Call Of Duty: Mobile).
 
 ---
 
