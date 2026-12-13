@@ -66,9 +66,5 @@ I enjoy learning by building projects, experimenting with new technologies, and 
 
 ---
 
-<p align="center">
-  **Thanks for stopping by! 🚀**
-</p>
-
 
 
