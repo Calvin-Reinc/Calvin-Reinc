@@ -66,5 +66,7 @@ I enjoy learning by building projects, experimenting with new technologies, and 
 
 ---
 
+## GitHub Wrapped 2027
+[![My GitHub Unwrapped](https://gh-unwrapped.com/u/calvin-reinc/badge)](https://gh-unwrapped.com/u/calvin-reinc)
 
 
