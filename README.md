@@ -1,4 +1,5 @@
 # Hey, I'm Calvin 👋
+## But I prefer Cally
 
 **Backend-focused Software Developer | Tech Enthusiast | Lifelong Learner**
 
@@ -55,14 +56,6 @@ I enjoy learning by building projects, experimenting with new technologies, and 
 ## Verified Credentials
 
   📜 **Full Certificate Archive:** [konyana.me/certificates.html](https://konyana.me/certificates.html)
-
----
-
-## GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-streak-stats-eight.vercel.app?user=Calvin-Reinc&theme=tokyonight&hide_border=true&background=1a1b27" height="180" alt="GitHub contribution streak" />
-</p>
 
 ---
 
