@@ -1,7 +1,6 @@
-# Hey, I'm Calvin 👋
-## But I prefer Cally
+# Hello World!, I'm Calvin 👋
 
-**Backend-focused Software Developer | Tech Enthusiast | Lifelong Learner**
+**Builder | Tech Enthusiast | Lifelong Learner**
 
 📍 Pretoria, South Africa 🇿🇦
 
